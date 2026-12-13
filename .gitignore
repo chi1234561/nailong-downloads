@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+work/
+.update-state/
+*.log
+*.auto-update.tmp
+.env
+.env.*
+backups/

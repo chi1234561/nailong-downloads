@@ -6,6 +6,7 @@
 - [公开仓库](https://github.com/chi1234561/nailong-downloads)
 - [更新任务与运行记录](https://github.com/chi1234561/nailong-downloads/actions/workflows/update-and-deploy.yml)
 - [首轮成功记录](https://github.com/chi1234561/nailong-downloads/actions/runs/49077829032)
+- [自动回写与再次发布验证](https://github.com/chi1234561/nailong-downloads/actions/runs/49078303616)
 
 ## 自动更新
 
@@ -19,6 +20,8 @@ GitHub 云端运行器每天北京时间约 **09:00** 检查更新，再把 `sit
 - 部分抓取失败仍可发布已验证页面，但本轮任务会标记失败，便于发现问题。
 
 首轮已确认：11/11 项目抓取成功，17 条下载项完整，6 条静态入口和 UI 保持不变；本轮没有新版本，因此下载地址没有变化。奶龙图标与线上页面均已实测。
+
+第二轮额外验证了真正的“更新 → 自动提交 → 推送 → 发布”闭环：仅把仓库源码的日期徽章临时设为前一天，云端自行恢复当天日期，由 `github-actions[bot]` 成功提交并推送后发布；没有修改下载链接或 UI。[机器人提交记录](https://github.com/chi1234561/nailong-downloads/commit/228558b7555b7097897a1e2e70b7e5964c95e5e7)。
 
 ## 手机手动更新
 
